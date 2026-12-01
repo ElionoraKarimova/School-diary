@@ -107,3 +107,15 @@ docker compose exec web mypy gradebook core users --config-file mypy.ini
 - `/api/v1/grades/` — grades (filterable by `subject`, `student`, `date`; write access restricted to teachers)
 - `/api/v1/homeworks/` — homework assignments (filterable by `schedule`, `date`; write access restricted to teachers)
 - `/api/v1/schedules/` — read-only class schedule
+
+## Demo
+```
+Live: https://schooldiaryweb.onrender.com/
+________________________________________________________
+Teacher - login:  Belen;   pass: EugUEy5xfR8jd8W
+Student - login:  Alba; pass: 63QppSxCnZE8zz7
+________________________________________________________
+
+Live API docs: https://schooldiaryweb.onrender.com/api/docs/
+Code: https://github.com/ElionoraKarimova/School-diary
+```
